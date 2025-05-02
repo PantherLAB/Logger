@@ -19,6 +19,12 @@
 				<Item Name="Show Panel Argument--cluster.ctl" Type="VI" URL="../Show Panel Argument--cluster.ctl"/>
 				<Item Name="Hide Panel Argument--cluster.ctl" Type="VI" URL="../Hide Panel Argument--cluster.ctl"/>
 				<Item Name="Show Diagram Argument--cluster.ctl" Type="VI" URL="../Show Diagram Argument--cluster.ctl"/>
+				<Item Name="Set Column Headers Argument--cluster.ctl" Type="VI" URL="../Set Column Headers Argument--cluster.ctl"/>
+				<Item Name="View File Argument--cluster.ctl" Type="VI" URL="../View File Argument--cluster.ctl"/>
+				<Item Name="Set File Path Argument--cluster.ctl" Type="VI" URL="../Set File Path Argument--cluster.ctl"/>
+				<Item Name="Set File Settings Argument--cluster.ctl" Type="VI" URL="../Set File Settings Argument--cluster.ctl"/>
+				<Item Name="Log Data Argument--cluster.ctl" Type="VI" URL="../Log Data Argument--cluster.ctl"/>
+				<Item Name="Set File Format Argument--cluster.ctl" Type="VI" URL="../Set File Format Argument--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -32,6 +38,12 @@
 			<Item Name="Stop Module.vi" Type="VI" URL="../Stop Module.vi"/>
 			<Item Name="Get Module Execution Status.vi" Type="VI" URL="../Get Module Execution Status.vi"/>
 			<Item Name="Show Diagram.vi" Type="VI" URL="../Show Diagram.vi"/>
+			<Item Name="Set Column Headers.vi" Type="VI" URL="../Set Column Headers.vi"/>
+			<Item Name="View File.vi" Type="VI" URL="../View File.vi"/>
+			<Item Name="Set File Path.vi" Type="VI" URL="../Set File Path.vi"/>
+			<Item Name="Set File Settings.vi" Type="VI" URL="../Set File Settings.vi"/>
+			<Item Name="Log Data.vi" Type="VI" URL="../Log Data.vi"/>
+			<Item Name="Set File Format.vi" Type="VI" URL="../Set File Format.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
@@ -95,6 +107,7 @@
 		<Item Name="Wait on Module Sync.vi" Type="VI" URL="../Wait on Module Sync.vi"/>
 	</Item>
 	<Item Name="OOP" Type="Folder">
+		<Item Name="File Formats--enum.ctl" Type="VI" URL="../File Formats--enum.ctl"/>
 		<Item Name="File.lvclass" Type="LVClass" URL="../Class Definitions/File/File.lvclass"/>
 		<Item Name="CSV.lvclass" Type="LVClass" URL="../Class Definitions/CSV/CSV.lvclass"/>
 		<Item Name="TDMS.lvclass" Type="LVClass" URL="../Class Definitions/TDMS/TDMS.lvclass"/>
