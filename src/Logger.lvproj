@@ -17,10 +17,13 @@
 		<Item Name="Testers" Type="Folder">
 			<Item Name="Test Logger API.vi" Type="VI" URL="../Libraries/Logger/Test Logger API.vi"/>
 		</Item>
-		<Item Name="Log File Example Ascii.vi" Type="VI" URL="../Log File Example Ascii.vi"/>
-		<Item Name="Log File Example DQMH.vi" Type="VI" URL="../Log File Example DQMH.vi"/>
-		<Item Name="Log File Example oop.vi" Type="VI" URL="../Log File Example oop.vi"/>
-		<Item Name="Log File Example TDMS.vi" Type="VI" URL="../Log File Example TDMS.vi"/>
+		<Item Name="1 - Log File Example ASCII.vi" Type="VI" URL="../1 - Log File Example ASCII.vi"/>
+		<Item Name="2 - Log File Example TDMS.vi" Type="VI" URL="../2 - Log File Example TDMS.vi"/>
+		<Item Name="3 - Log File Example oop.vi" Type="VI" URL="../3 - Log File Example oop.vi"/>
+		<Item Name="4 - Log File Example DQMH.vi" Type="VI" URL="../4 - Log File Example DQMH.vi"/>
+		<Item Name="5 - Log File Example DQMH Self Supervised.vi" Type="VI" URL="../5 - Log File Example DQMH Self Supervised.vi"/>
+		<Item Name="6a - Log File Example DQMH Supervised.vi" Type="VI" URL="../6a - Log File Example DQMH Supervised.vi"/>
+		<Item Name="6b - Log File Example DQMH Supervisor.vi" Type="VI" URL="../6b - Log File Example DQMH Supervisor.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Acquire Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Acquire Semaphore.vi"/>
