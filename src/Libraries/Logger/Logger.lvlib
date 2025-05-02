@@ -25,6 +25,8 @@
 				<Item Name="Set File Settings Argument--cluster.ctl" Type="VI" URL="../Set File Settings Argument--cluster.ctl"/>
 				<Item Name="Log Data Argument--cluster.ctl" Type="VI" URL="../Log Data Argument--cluster.ctl"/>
 				<Item Name="Set File Format Argument--cluster.ctl" Type="VI" URL="../Set File Format Argument--cluster.ctl"/>
+				<Item Name="Close File Argument--cluster.ctl" Type="VI" URL="../Close File Argument--cluster.ctl"/>
+				<Item Name="Log Data (Reply Payload)--cluster.ctl" Type="VI" URL="../Log Data (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -44,6 +46,7 @@
 			<Item Name="Set File Settings.vi" Type="VI" URL="../Set File Settings.vi"/>
 			<Item Name="Log Data.vi" Type="VI" URL="../Log Data.vi"/>
 			<Item Name="Set File Format.vi" Type="VI" URL="../Set File Format.vi"/>
+			<Item Name="Close File.vi" Type="VI" URL="../Close File.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
