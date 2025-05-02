@@ -18,6 +18,7 @@
 			<Item Name="Test Logger API.vi" Type="VI" URL="../Libraries/Logger/Test Logger API.vi"/>
 		</Item>
 		<Item Name="Log File Example Ascii.vi" Type="VI" URL="../Log File Example Ascii.vi"/>
+		<Item Name="Log File Example oop.vi" Type="VI" URL="../Log File Example oop.vi"/>
 		<Item Name="Log File Example TDMS.vi" Type="VI" URL="../Log File Example TDMS.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
