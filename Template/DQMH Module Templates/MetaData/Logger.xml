@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="Windows-1252" standalone="yes"?>
+<MetaData>
+  <DQMHTemplate>
+    <Title>Logger</Title>
+    <Description>To Log Data in different formats</Description>
+    <LocationPath>PantherLAB/Logger</LocationPath>
+    <LibraryPath>Logger.lvlib</LibraryPath>
+    <TesterPath>Test Logger API.vi</TesterPath>
+    <CustomVIPath></CustomVIPath>
+    <AbsolutePaths>FALSE</AbsolutePaths>
+    <DefaultTesterVirtualFolder>Testers</DefaultTesterVirtualFolder>
+    <DefaultModuleVirtualFolder>Modules</DefaultModuleVirtualFolder>
+    <DefaultRelativeSavePath>Libraries</DefaultRelativeSavePath>
+  </DQMHTemplate>
+</MetaData>
