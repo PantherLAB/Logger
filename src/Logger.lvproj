@@ -22,8 +22,9 @@
 		<Item Name="3 - Log File Example oop.vi" Type="VI" URL="../3 - Log File Example oop.vi"/>
 		<Item Name="4 - Log File Example DQMH.vi" Type="VI" URL="../4 - Log File Example DQMH.vi"/>
 		<Item Name="5 - Log File Example DQMH Self Supervised.vi" Type="VI" URL="../5 - Log File Example DQMH Self Supervised.vi"/>
-		<Item Name="6a - Log File Example DQMH Supervised.vi" Type="VI" URL="../6a - Log File Example DQMH Supervised.vi"/>
-		<Item Name="6b - Log File Example DQMH Supervisor.vi" Type="VI" URL="../6b - Log File Example DQMH Supervisor.vi"/>
+		<Item Name="6a - Log File Example DQMH Supervisor.vi" Type="VI" URL="../6a - Log File Example DQMH Supervisor.vi"/>
+		<Item Name="6b - Log File Example DQMH Supervised.vi" Type="VI" URL="../6b - Log File Example DQMH Supervised.vi"/>
+		<Item Name="6c - Log File Example DQMH Supervised no details.vi" Type="VI" URL="../6c - Log File Example DQMH Supervised no details.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Acquire Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Acquire Semaphore.vi"/>
