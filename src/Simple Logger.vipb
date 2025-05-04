@@ -1,4 +1,4 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-02 19:44:47" Creator="Enrique" Comments="" ID="5ca3aa3284d8d0c171cd8ed607035049">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-03 19:08:52" Creator="Enrique" Comments="" ID="ab0795d4dc16e462ad995ebbc8a95f41">
   <Library_General_Settings>
     <Package_File_Name>PantherLAB_lib_Simple_Logger</Package_File_Name>
     <Library_Version>1.0.0.2</Library_Version>
@@ -42,16 +42,7 @@ Key Features:
       <Copyright/>
       <Packager>Enrique Noe</Packager>
       <URL>https://github.com/PantherLAB/Logger</URL>
-      <Release_Notes>Initial Release.
-
-This module serves as a practical demonstration of the DQMH (Delacor Queued Message Handler) Framework, featuring a logger example with multiple implementations.  
-
-Key Features:  
-- Flexible Logging Options: Examples for logging data in both CSV and TDMS file formats.  
-- OOP Implementation: Includes a File Abstraction Class showcasing how to achieve similar functionality using object-oriented programming (OOP) principles.  
-- DQMH Integration: Provides simple DQMH examples to perform the same logging operations   to highlight some advantages.
-
-</Release_Notes>
+      <Release_Notes>Fixed issue with Module closing references, using First call made imposible to reuse the module while this was still in memory.</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -135,6 +126,9 @@ Key Features:
         <Namespace_Type>Prefix</Namespace_Type>
         <Namespace>PantherLAB_lib_</Namespace>
       </Namespace_Overrides>
+      <Exclusions>
+        <Path>Logger.lvproj</Path>
+      </Exclusions>
       <Place_Folder_Contents>
         <Path/>
       </Place_Folder_Contents>
@@ -448,7 +442,7 @@ Key Features:
         <Path>Libraries\Logger\Get Number of Columns.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>93EBCBBA1B8617CD759677FC67A165C7</GUID>
+      <GUID>DA6EA93D0793A3B6DCF3EE9769D0B165</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -502,7 +496,7 @@ Key Features:
         <Sub_Palette_Index>-1</Sub_Palette_Index>
         <NameSub_Menu_Name>3 - Log File Example oop.vi</NameSub_Menu_Name>
         <Short_Name/>
-        <is_Merge_VI>false</is_Merge_VI>
+        <is_Merge_VI>true</is_Merge_VI>
         <Position>
           <Row>1</Row>
           <Column>3</Column>
@@ -516,7 +510,7 @@ Key Features:
         <Sub_Palette_Index>-1</Sub_Palette_Index>
         <NameSub_Menu_Name>4 - Log File Example DQMH.vi</NameSub_Menu_Name>
         <Short_Name/>
-        <is_Merge_VI>false</is_Merge_VI>
+        <is_Merge_VI>true</is_Merge_VI>
         <Position>
           <Row>2</Row>
           <Column>1</Column>
@@ -530,7 +524,7 @@ Key Features:
         <Sub_Palette_Index>-1</Sub_Palette_Index>
         <NameSub_Menu_Name>5 - Log File Example DQMH Self Supervised.vi</NameSub_Menu_Name>
         <Short_Name/>
-        <is_Merge_VI>false</is_Merge_VI>
+        <is_Merge_VI>true</is_Merge_VI>
         <Position>
           <Row>2</Row>
           <Column>2</Column>
@@ -581,7 +575,7 @@ Key Features:
         <Path>6c - Log File Example DQMH Supervised no details.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>989CC7403CDAFA3FC2A5B1A1C84C2DA5</GUID>
+      <GUID>F14237AA526129859A39D2B095489809</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
