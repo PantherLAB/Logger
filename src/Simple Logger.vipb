@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-03 19:30:45" Creator="Enrique" Comments="" ID="d9b99775b75490b0a9160ee273b84228">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-03 21:18:56" Creator="Enrique" Comments="" ID="e3573b2c698fa3ed247a4f895196fd3b">
   <Library_General_Settings>
     <Package_File_Name>PantherLAB_lib_Simple_Logger</Package_File_Name>
-    <Library_Version>1.0.1.3</Library_Version>
+    <Library_Version>1.0.2.4</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>Z:\GitClones\Package\Simple Logger</Library_Output_Folder>
@@ -42,7 +42,7 @@ Key Features:
       <Copyright/>
       <Packager>Enrique Noe</Packager>
       <URL>https://github.com/PantherLAB/Logger</URL>
-      <Release_Notes>Fixed issue with Module closing references, using First call made imposible to reuse the module while this was still in memory.</Release_Notes>
+      <Release_Notes>Fixed issue with Module closing references, created a method to preserve values when setting the file format</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -442,7 +442,7 @@ Key Features:
         <Path>Libraries\Logger\Get Number of Columns.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>DA6EA93D0793A3B6DCF3EE9769D0B165</GUID>
+      <GUID>0924F42149DB11FE5099B044F48E2081</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -575,7 +575,7 @@ Key Features:
         <Path>6c - Log File Example DQMH Supervised no details.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>F14237AA526129859A39D2B095489809</GUID>
+      <GUID>3638C5A59EB9F0B87EBB2956638318F8</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
