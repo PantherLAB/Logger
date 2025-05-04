@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:56:46" Modified_Date="2025-05-03 19:41:39" Creator="Enrique" Comments="" ID="e276160aa8bf61794d1ad289a6eba04d">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:56:46" Modified_Date="2025-05-03 21:27:20" Creator="Enrique" Comments="" ID="a340fcc81e226cd6627cebf8f2ccb211">
   <Library_General_Settings>
     <Package_File_Name>PantherLAB_lib_Logger_Module_Template</Package_File_Name>
-    <Library_Version>1.0.1.4</Library_Version>
+    <Library_Version>1.0.1.5</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>DQMH Module Templates</Library_Source_Folder>
     <Library_Output_Folder>Z:\GitClones\Package\Simple Logger</Library_Output_Folder>
