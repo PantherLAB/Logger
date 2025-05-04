@@ -121,4 +121,5 @@
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 	</Item>
+	<Item Name="Preserving Class Values.vi" Type="VI" URL="../Preserving Class Values.vi"/>
 </Library>
