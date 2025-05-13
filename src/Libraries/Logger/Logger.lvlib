@@ -117,9 +117,9 @@
 		<Item Name="File.lvclass" Type="LVClass" URL="../Class Definitions/File/File.lvclass"/>
 		<Item Name="CSV.lvclass" Type="LVClass" URL="../Class Definitions/CSV/CSV.lvclass"/>
 		<Item Name="TDMS.lvclass" Type="LVClass" URL="../Class Definitions/TDMS/TDMS.lvclass"/>
+		<Item Name="Preserving Class Values.vi" Type="VI" URL="../Preserving Class Values.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 	</Item>
-	<Item Name="Preserving Class Values.vi" Type="VI" URL="../Preserving Class Values.vi"/>
 </Library>
