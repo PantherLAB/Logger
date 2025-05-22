@@ -29,12 +29,15 @@
 				<Item Name="Log Data (Reply Payload)--cluster.ctl" Type="VI" URL="../Log Data (Reply Payload)--cluster.ctl"/>
 				<Item Name="Get Number of Columns Argument--cluster.ctl" Type="VI" URL="../Get Number of Columns Argument--cluster.ctl"/>
 				<Item Name="Get Number of Columns (Reply Payload)--cluster.ctl" Type="VI" URL="../Get Number of Columns (Reply Payload)--cluster.ctl"/>
+				<Item Name="Create File Argument--cluster.ctl" Type="VI" URL="../Create File Argument--cluster.ctl"/>
+				<Item Name="Create File (Reply Payload)--cluster.ctl" Type="VI" URL="../Create File (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
 				<Item Name="Status Updated Argument--cluster.ctl" Type="VI" URL="../Status Updated Argument--cluster.ctl"/>
 				<Item Name="Error Reported Argument--cluster.ctl" Type="VI" URL="../Error Reported Argument--cluster.ctl"/>
 			</Item>
+			<Item Name="File Extension--enum.ctl" Type="VI" URL="../File Extension--enum.ctl"/>
 		</Item>
 		<Item Name="Requests" Type="Folder">
 			<Item Name="Show Panel.vi" Type="VI" URL="../Show Panel.vi"/>
@@ -50,6 +53,7 @@
 			<Item Name="Set File Format.vi" Type="VI" URL="../Set File Format.vi"/>
 			<Item Name="Close File.vi" Type="VI" URL="../Close File.vi"/>
 			<Item Name="Get Number of Columns.vi" Type="VI" URL="../Get Number of Columns.vi"/>
+			<Item Name="Create File.vi" Type="VI" URL="../Create File.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
@@ -67,6 +71,7 @@
 		<Item Name="Error Reported.vi" Type="VI" URL="../Error Reported.vi"/>
 		<Item Name="Module Did Stop.vi" Type="VI" URL="../Module Did Stop.vi"/>
 		<Item Name="Update Module Execution Status.vi" Type="VI" URL="../Update Module Execution Status.vi"/>
+		<Item Name="File Created.vi" Type="VI" URL="../File Created.vi"/>
 	</Item>
 	<Item Name="Requests" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
