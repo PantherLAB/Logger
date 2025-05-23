@@ -37,7 +37,6 @@
 				<Item Name="Status Updated Argument--cluster.ctl" Type="VI" URL="../Status Updated Argument--cluster.ctl"/>
 				<Item Name="Error Reported Argument--cluster.ctl" Type="VI" URL="../Error Reported Argument--cluster.ctl"/>
 			</Item>
-			<Item Name="File Extension--enum.ctl" Type="VI" URL="../File Extension--enum.ctl"/>
 		</Item>
 		<Item Name="Requests" Type="Folder">
 			<Item Name="Show Panel.vi" Type="VI" URL="../Show Panel.vi"/>
@@ -119,10 +118,13 @@
 	</Item>
 	<Item Name="OOP" Type="Folder">
 		<Item Name="File Formats--enum.ctl" Type="VI" URL="../File Formats--enum.ctl"/>
+		<Item Name="File Extension--enum.ctl" Type="VI" URL="../File Extension--enum.ctl"/>
+		<Item Name="Delimiter--enum.ctl" Type="VI" URL="../Delimiter--enum.ctl"/>
 		<Item Name="File.lvclass" Type="LVClass" URL="../Class Definitions/File/File.lvclass"/>
 		<Item Name="CSV.lvclass" Type="LVClass" URL="../Class Definitions/CSV/CSV.lvclass"/>
 		<Item Name="TDMS.lvclass" Type="LVClass" URL="../Class Definitions/TDMS/TDMS.lvclass"/>
 		<Item Name="Preserving Class Values.vi" Type="VI" URL="../Preserving Class Values.vi"/>
+		<Item Name="Convert Delimiter Enum to String.vi" Type="VI" URL="../Convert Delimiter Enum to String.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
