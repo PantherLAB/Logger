@@ -86,6 +86,7 @@
 			<Item Name="Module Timeout--constant.vi" Type="VI" URL="../Module Timeout--constant.vi"/>
 		</Item>
 		<Item Name="Errors" Type="Folder">
+			<Item Name="File not Open--error.vi" Type="VI" URL="../File not Open--error.vi"/>
 			<Item Name="Module Not Running--error.vi" Type="VI" URL="../Module Not Running--error.vi"/>
 			<Item Name="Module Not Stopped--error.vi" Type="VI" URL="../Module Not Stopped--error.vi"/>
 			<Item Name="Module Not Synced--error.vi" Type="VI" URL="../Module Not Synced--error.vi"/>
