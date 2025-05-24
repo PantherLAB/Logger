@@ -31,6 +31,8 @@
 				<Item Name="Get Number of Columns (Reply Payload)--cluster.ctl" Type="VI" URL="../Get Number of Columns (Reply Payload)--cluster.ctl"/>
 				<Item Name="Create File Argument--cluster.ctl" Type="VI" URL="../Create File Argument--cluster.ctl"/>
 				<Item Name="Create File (Reply Payload)--cluster.ctl" Type="VI" URL="../Create File (Reply Payload)--cluster.ctl"/>
+				<Item Name="Open File Argument--cluster.ctl" Type="VI" URL="../Open File Argument--cluster.ctl"/>
+				<Item Name="Open File (Reply Payload)--cluster.ctl" Type="VI" URL="../Open File (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -53,6 +55,7 @@
 			<Item Name="Close File.vi" Type="VI" URL="../Close File.vi"/>
 			<Item Name="Get Number of Columns.vi" Type="VI" URL="../Get Number of Columns.vi"/>
 			<Item Name="Create File.vi" Type="VI" URL="../Create File.vi"/>
+			<Item Name="Open File.vi" Type="VI" URL="../Open File.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
