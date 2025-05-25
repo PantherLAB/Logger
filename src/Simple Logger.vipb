@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-25 05:53:17" Creator="Enrique" Comments="" ID="830338b2c10771c442c8a6f9e41c9b40">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:25:14" Modified_Date="2025-05-25 06:51:33" Creator="Enrique" Comments="" ID="1047383add9327b491143bf13781f871">
   <Library_General_Settings>
     <Package_File_Name>PantherLAB_lib_Simple_Logger</Package_File_Name>
-    <Library_Version>1.0.2.6</Library_Version>
+    <Library_Version>1.0.2.7</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>..\..\Package\Simple Logger</Library_Output_Folder>
@@ -45,9 +45,10 @@ Key Features:
       <Copyright/>
       <Packager>Enrique Noe</Packager>
       <URL>https://github.com/PantherLAB/Logger</URL>
-      <Release_Notes>Updated with two different approaches to DQMH module:
-1) Create a Request to Class method mirror. Useful when the class may be used without the DQMH module and the DQMH module was mainly created to test the class.
-2) Create a higher level of abstraction at the DQMH module with DX in mind</Release_Notes>
+      <Release_Notes>The Diagram Disabled Structure causes issues when building the
+package because the code in the disabled structure does not build propertly
+
+Instead, used case structures with a constant wired to the selector</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -508,7 +509,7 @@ Key Features:
         <Path>Libraries\Logger\Get Number of Columns.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>21F353E99272F369FE4F336C65A3E5AA</GUID>
+      <GUID>6CD8A0508669E5B4473938B8B059B3DB</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -641,7 +642,7 @@ Key Features:
         <Path>6c - Log File Example DQMH Supervised no details.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>86158D161F756972B33DA38108103C8A</GUID>
+      <GUID>9A4D80430F669CD0D882E282BE2A6E72</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
