@@ -1,10 +1,10 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:56:46" Modified_Date="2025-05-03 21:27:20" Creator="Enrique" Comments="" ID="a340fcc81e226cd6627cebf8f2ccb211">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-05-02 19:56:46" Modified_Date="2025-05-25 06:04:01" Creator="Enrique" Comments="" ID="a861b5014f15629e1a7e88f910a37872">
   <Library_General_Settings>
     <Package_File_Name>PantherLAB_lib_Logger_Module_Template</Package_File_Name>
-    <Library_Version>1.0.1.5</Library_Version>
+    <Library_Version>1.0.1.6</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>DQMH Module Templates</Library_Source_Folder>
-    <Library_Output_Folder>Z:\GitClones\Package\Simple Logger</Library_Output_Folder>
+    <Library_Output_Folder>..\..\Package\Simple Logger</Library_Output_Folder>
     <Company_Name>PantherLAB</Company_Name>
     <Library_Summary/>
     <Library_License/>
@@ -17,8 +17,8 @@
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
-      <External_Dependencies>delacor_lib_qmh &gt;= 7.1.0.1498</External_Dependencies>
-      <Direct_Dependencies>delacor_lib_qmh-7.1.0.1498</Direct_Dependencies>
+      <External_Dependencies>delacor_lib_qmh &gt;= 7.1.0.1503</External_Dependencies>
+      <Direct_Dependencies>delacor_lib_qmh-7.1.0.1503</Direct_Dependencies>
     </Package_Dependencies>
     <Custom_Action_VIs>
       <Pre-Build_VI/>
@@ -31,11 +31,14 @@
     <VI_Package_Configuration_File>Logger Module Template.vipc</VI_Package_Configuration_File>
     <Description>
       <One_Line_Description_Summary>Simple Logger Module Template</One_Line_Description_Summary>
-      <Description>Simple Logger Module Template</Description>
+      <Description>Simple Logger Module Template - this is meant as an example to be used during a training course</Description>
       <Copyright/>
       <Packager>Enrique Noe</Packager>
       <URL>https://github.com/PantherLAB/Logger</URL>
-      <Release_Notes>Fixed issue with references not handled properly.</Release_Notes>
+      <Release_Notes>DQMH Module has two approaches:
+
+1) Requests mirror class methods
+2) Requests are simplified with DX in mind</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
