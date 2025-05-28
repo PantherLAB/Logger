@@ -29,6 +29,10 @@
 				<Item Name="Log Data (Reply Payload)--cluster.ctl" Type="VI" URL="../Log Data (Reply Payload)--cluster.ctl"/>
 				<Item Name="Get Number of Columns Argument--cluster.ctl" Type="VI" URL="../Get Number of Columns Argument--cluster.ctl"/>
 				<Item Name="Get Number of Columns (Reply Payload)--cluster.ctl" Type="VI" URL="../Get Number of Columns (Reply Payload)--cluster.ctl"/>
+				<Item Name="Create File Argument--cluster.ctl" Type="VI" URL="../Create File Argument--cluster.ctl"/>
+				<Item Name="Create File (Reply Payload)--cluster.ctl" Type="VI" URL="../Create File (Reply Payload)--cluster.ctl"/>
+				<Item Name="Open File Argument--cluster.ctl" Type="VI" URL="../Open File Argument--cluster.ctl"/>
+				<Item Name="Open File (Reply Payload)--cluster.ctl" Type="VI" URL="../Open File (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -50,6 +54,8 @@
 			<Item Name="Set File Format.vi" Type="VI" URL="../Set File Format.vi"/>
 			<Item Name="Close File.vi" Type="VI" URL="../Close File.vi"/>
 			<Item Name="Get Number of Columns.vi" Type="VI" URL="../Get Number of Columns.vi"/>
+			<Item Name="Create File.vi" Type="VI" URL="../Create File.vi"/>
+			<Item Name="Open File.vi" Type="VI" URL="../Open File.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
@@ -67,6 +73,7 @@
 		<Item Name="Error Reported.vi" Type="VI" URL="../Error Reported.vi"/>
 		<Item Name="Module Did Stop.vi" Type="VI" URL="../Module Did Stop.vi"/>
 		<Item Name="Update Module Execution Status.vi" Type="VI" URL="../Update Module Execution Status.vi"/>
+		<Item Name="File Created.vi" Type="VI" URL="../File Created.vi"/>
 	</Item>
 	<Item Name="Requests" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
@@ -82,6 +89,7 @@
 			<Item Name="Module Timeout--constant.vi" Type="VI" URL="../Module Timeout--constant.vi"/>
 		</Item>
 		<Item Name="Errors" Type="Folder">
+			<Item Name="File not Open--error.vi" Type="VI" URL="../File not Open--error.vi"/>
 			<Item Name="Module Not Running--error.vi" Type="VI" URL="../Module Not Running--error.vi"/>
 			<Item Name="Module Not Stopped--error.vi" Type="VI" URL="../Module Not Stopped--error.vi"/>
 			<Item Name="Module Not Synced--error.vi" Type="VI" URL="../Module Not Synced--error.vi"/>
@@ -114,10 +122,13 @@
 	</Item>
 	<Item Name="OOP" Type="Folder">
 		<Item Name="File Formats--enum.ctl" Type="VI" URL="../File Formats--enum.ctl"/>
+		<Item Name="File Extension--enum.ctl" Type="VI" URL="../File Extension--enum.ctl"/>
+		<Item Name="Delimiter--enum.ctl" Type="VI" URL="../Delimiter--enum.ctl"/>
 		<Item Name="File.lvclass" Type="LVClass" URL="../Class Definitions/File/File.lvclass"/>
 		<Item Name="CSV.lvclass" Type="LVClass" URL="../Class Definitions/CSV/CSV.lvclass"/>
 		<Item Name="TDMS.lvclass" Type="LVClass" URL="../Class Definitions/TDMS/TDMS.lvclass"/>
 		<Item Name="Preserving Class Values.vi" Type="VI" URL="../Preserving Class Values.vi"/>
+		<Item Name="Convert Delimiter Enum to String.vi" Type="VI" URL="../Convert Delimiter Enum to String.vi"/>
 	</Item>
 	<Item Name="Main.vi" Type="VI" URL="../Main.vi">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
