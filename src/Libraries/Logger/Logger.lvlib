@@ -1,8 +1,8 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Library LVVersion="16008000">
+<Library LVVersion="26008000">
 	<Property Name="NI.Lib.Description" Type="Str">To Log Data in different formats</Property>
-	<Property Name="NI.Lib.Icon" Type="Bin">&amp;A#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!)6!!!*Q(C=\&gt;8.=2J"')4BFMM(8=H!R&gt;8(4I%53/&amp;,A;O/J0#F1!KEU#G1!CF)\YSH:"W%O.AOFUKTT!J[`BZGFZ5US[0U8=`XSM]0S_^WT:0G34@;.6Z[-`T^^LPDXWU@ITZ9`Z&lt;`4N&amp;8_3K@OTT&gt;`2(]^&gt;`"A];$C"JK5YNKD77@1R\SE)=]Z#&amp;P]C:P]C:P]C9P]C)P]C)P]C)XO=F.&lt;H+4GXQ?Z#)8O=ABB=8$1G(3-%(I$%8B&amp;$T"%TT"QU=&amp;4`!%4`!%$VU50-%40-%40!R4]!20]!20]$$6F'1?Z(C#B_H6?"J0YWE]D9=FV8A;1,.9-X%T#1QVD=W&lt;RN.Y'A^PV8A;4_.J0)W(:D7?RN.Y'E`D9=D=F:[;=:$D92I6HM*4?!J0Y7&amp;K&amp;:\#5XA+4_&amp;B/27?QF-ACA7,S3'I'&amp;2U+$Y5HM,$(R7?QF.Y#E`BI7F?I:I\-T4D)-&gt;D0-:D0-:D0%QBYT%?YT%?YW&amp;;'9`R')`R'!^,S8C-RXA-R#T+]D+4G9'GEQG-B^?]7TSP5E_*ZS'NGV@LJN3[W&lt;2O)KW&lt;1_OC;VV-L9OEN@F;G[KV76K&lt;I08FN.";'+V&amp;N!;0DLJSPF$0V"0V3$V1^^1&gt;&gt;5P&gt;D+&amp;`O/0V?N8F=N(Z@.&lt;J&gt;.,R?.4B=."_P^&gt;ON^.WO^6GMXF^$0TA?(UA`(IO0@(_6PU(`Z``AW?DPOHN'OT2#U_3*2I!!!!!</Property>
-	<Property Name="NI.Lib.SourceVersion" Type="Int">369131520</Property>
+	<Property Name="NI.Lib.Icon" Type="Bin">*A#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!)6!!!*Q(C=\&gt;8.=2J"')4BFMM(8=H!R&gt;8(4I%53/&amp;,A;O/J0#F1!KEU#G1!CF)\YSH:"W%O.AOFUKTT!J[`BZGFZ5US[0U8=`XSM]0S_^WT:0G34@;.6Z[-`T^^LPDXWU@ITZ9`Z&lt;`4N&amp;8_3K@OTT&gt;`2(]^&gt;`"A];$C"JK5YNKD77@1R\SE)=]Z#&amp;P]C:P]C:P]C9P]C)P]C)P]C)XO=F.&lt;H+4GXQ?Z#)8O=ABB=8$1G(3-%(I$%8B&amp;$T"%TT"QU=&amp;4`!%4`!%$VU50-%40-%40!R4]!20]!20]$$6F'1?Z(C#B_H6?"J0YWE]D9=FV8A;1,.9-X%T#1QVD=W&lt;RN.Y'A^PV8A;4_.J0)W(:D7?RN.Y'E`D9=D=F:[;=:$D92I6HM*4?!J0Y7&amp;K&amp;:\#5XA+4_&amp;B/27?QF-ACA7,S3'I'&amp;2U+$Y5HM,$(R7?QF.Y#E`BI7F?I:I\-T4D)-&gt;D0-:D0-:D0%QBYT%?YT%?YW&amp;;'9`R')`R'!^,S8C-RXA-R#T+]D+4G9'GEQG-B^?]7TSP5E_*ZS'NGV@LJN3[W&lt;2O)KW&lt;1_OC;VV-L9OEN@F;G[KV76K&lt;I08FN.";'+V&amp;N!;0DLJSPF$0V"0V3$V1^^1&gt;&gt;5P&gt;D+&amp;`O/0V?N8F=N(Z@.&lt;J&gt;.,R?.4B=."_P^&gt;ON^.WO^6GMXF^$0TA?(UA`(IO0@(_6PU(`Z``AW?DPOHN'OT2#U_3*2I!!!!!</Property>
+	<Property Name="NI.Lib.SourceVersion" Type="Int">637566976</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Property Name="NI.SortType" Type="Int">3</Property>
@@ -20,7 +20,7 @@
 				<Item Name="Hide Panel Argument--cluster.ctl" Type="VI" URL="../Hide Panel Argument--cluster.ctl"/>
 				<Item Name="Show Diagram Argument--cluster.ctl" Type="VI" URL="../Show Diagram Argument--cluster.ctl"/>
 				<Item Name="Set Column Headers Argument--cluster.ctl" Type="VI" URL="../Set Column Headers Argument--cluster.ctl"/>
-				<Item Name="View File Argument--cluster.ctl" Type="VI" URL="../View File Argument--cluster.ctl"/>
+				<Item Name="View File on closing Argument--cluster.ctl" Type="VI" URL="../View File on closing Argument--cluster.ctl"/>
 				<Item Name="Set File Path Argument--cluster.ctl" Type="VI" URL="../Set File Path Argument--cluster.ctl"/>
 				<Item Name="Set File Settings Argument--cluster.ctl" Type="VI" URL="../Set File Settings Argument--cluster.ctl"/>
 				<Item Name="Log Data Argument--cluster.ctl" Type="VI" URL="../Log Data Argument--cluster.ctl"/>
@@ -33,6 +33,7 @@
 				<Item Name="Create File (Reply Payload)--cluster.ctl" Type="VI" URL="../Create File (Reply Payload)--cluster.ctl"/>
 				<Item Name="Open File Argument--cluster.ctl" Type="VI" URL="../Open File Argument--cluster.ctl"/>
 				<Item Name="Open File (Reply Payload)--cluster.ctl" Type="VI" URL="../Open File (Reply Payload)--cluster.ctl"/>
+				<Item Name="Log Waveform Argument--cluster.ctl" Type="VI" URL="../Log Waveform Argument--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -47,7 +48,7 @@
 			<Item Name="Get Module Execution Status.vi" Type="VI" URL="../Get Module Execution Status.vi"/>
 			<Item Name="Show Diagram.vi" Type="VI" URL="../Show Diagram.vi"/>
 			<Item Name="Set Column Headers.vi" Type="VI" URL="../Set Column Headers.vi"/>
-			<Item Name="View File.vi" Type="VI" URL="../View File.vi"/>
+			<Item Name="View File on closing.vi" Type="VI" URL="../View File on closing.vi"/>
 			<Item Name="Set File Path.vi" Type="VI" URL="../Set File Path.vi"/>
 			<Item Name="Set File Settings.vi" Type="VI" URL="../Set File Settings.vi"/>
 			<Item Name="Log Data.vi" Type="VI" URL="../Log Data.vi"/>
@@ -56,6 +57,7 @@
 			<Item Name="Get Number of Columns.vi" Type="VI" URL="../Get Number of Columns.vi"/>
 			<Item Name="Create File.vi" Type="VI" URL="../Create File.vi"/>
 			<Item Name="Open File.vi" Type="VI" URL="../Open File.vi"/>
+			<Item Name="Log Waveform.vi" Type="VI" URL="../Log Waveform.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>

@@ -1,0 +1,50 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="DQMH Example TDMS.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+        <Smart>
+          <Probe signalUID="708" menuID="-1" itemID="-1" path="C:\Program Files (x86)\National Instruments\LabVIEW 2026\vi.lib\_probes\default\StringProbe.vi" displayName="Probe"/>
+          <Probe signalUID="1598" menuID="-1" itemID="-1" path="C:\Program Files (x86)\National Instruments\LabVIEW 2026\vi.lib\_probes\default\StringProbe.vi"/>
+          <Probe signalUID="3742" menuID="-1" itemID="-1" path="C:\Program Files (x86)\National Instruments\LabVIEW 2026\vi.lib\_probes\default\StringProbe.vi"/>
+        </Smart>
+      </Probes>
+    </VI>
+    <VI name="Logger.lvlib:Main.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Logger.lvlib:TDMS.lvclass:Open File.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+        <Smart>
+          <Probe signalUID="1460" menuID="-1" itemID="-1" path="C:\Program Files (x86)\National Instruments\LabVIEW 2026\vi.lib\_probes\default\ConditionalErrorProbe.vi"/>
+          <Probe signalUID="1316" menuID="-1" itemID="-1" path="C:\Program Files (x86)\National Instruments\LabVIEW 2026\vi.lib\_probes\default\ConditionalErrorProbe.vi"/>
+        </Smart>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
